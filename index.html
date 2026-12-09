@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Triangle Design | 三角設計</title>
+
+<link rel="stylesheet" href="css/new-style.css">
+	
+<link rel="icon" href="images/logo.png" type="image/x-icon">
+</head>
+
+<body>
+<!-- 開場工程幕簾 (Industrial Shutter Preloader) -->
+<div class="preloader" id="preloader">
+  <div class="preloader-panel top"></div>
+  <div class="preloader-panel bottom"></div>
+  <div class="preloader-center" id="preloaderCenter">
+    <div class="preloader-meta">
+      <span>TRIANGLE DESIGN // EST. 1996</span>
+      <span id="preloaderPercent">00%</span>
+    </div>
+    <div class="preloader-bar">
+      <div class="preloader-progress" id="preloaderProgress"></div>
+    </div>
+  </div>
+</div>	
+	
+<!-- 固定懸浮導覽列 (Fixed Floating Navbar) -->
+<header class="industrial-navbar" id="navbar">
+  <div class="nav-container">
+    <!-- 左側：品牌 Logo -->
+    <a href="#" class="nav-logo">
+		<img src="images/logo.png">
+      <span class="logo-bold">TRIANGLE</span><span class="logo-light">DESIGN</span>
+    </a>
+
+    <!-- 中間：桌上型選單連結 -->
+    <nav class="nav-links">
+      <a href="#services" class="nav-link">服務項目</a>
+      <a href="#about" class="nav-link">關於我們</a>
+      <a href="#works" class="nav-link">作品展示</a>
+      <a href="#contact" class="nav-link">聯絡我們</a>
+		<a href="new-index-en.html" class="nav-link nav-switch">EN | ENGLISH ↗</a>
+    </nav>
+	  
+	  <!-- 右側：行動端漢堡按鈕 (Mobile Only) -->
+	  <button class="mobile-toggle-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+  </div>
+	
+  <!-- 行動版展開選單 (Mobile Drawer Menu) -->
+  <div class="mobile-menu-drawer" id="mobileDrawer">
+    <nav class="mobile-nav-links">
+      <a href="#services" class="mobile-nav-link">01 / 服務項目</a>
+      <a href="#about" class="mobile-nav-link">02 / 關於我們</a>
+      <a href="#works" class="mobile-nav-link">03 / 作品展示</a>
+      <a href="#contact" class="mobile-nav-link">04 / 聯絡我們</a>
+		<a href="new-index-en.html" class="mobile-nav-link mobile-nav-switch">EN / ENGLISH ↗</a>
+    </nav>
+  </div>
+</header>
+<!-- Hero 區塊：背景壓暗影片 + 前方白底懸浮資訊卡 -->
+<section class="industrial-hero-v2">
+  <!-- 背景影片區塊 -->
+  <div class="hero-video-bg">
+    <video autoplay loop muted playsinline poster="images/sky-poster.jpg">
+      <source src="images/sky-video.mp4" type="video/mp4">
+    </video>
+    <div class="video-overlay"></div>
+  </div>
+
+  <!-- 前方高對比懸浮資訊卡 -->
+  <div class="hero-content-wrapper">
+    <div class="hero-floating-card">
+      <div class="card-tag">
+        工業設計與視覺重構 / 新竹
+      </div>
+      <h1 class="hero-title">
+        美學直覺 + 先進科技技術 <br><span class="outline-text">三角設計</span>
+      </h1>
+      <p class="hero-subtitle">
+        站在美學感性與工程精密的交會點，我們將大膽的想法轉化為具體的產品與視覺體驗。
+      </p>
+      <div class="hero-actions">
+        <a href="#works" class="btn-primary-dark">瀏覽作品 ↓</a>
+        <a href="#contact" class="btn-outline-dark">專案洽詢 ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services 區塊：工業風大序號 + 自由化圖文拼貼 (帶圖片預留位置) -->
+<section class="industrial-services-v2" id="services">
+  <div class="section-header">
+    <span class="section-num">/ 01</span>
+    <h2 class="section-title">服務項目</h2>
+  </div>
+
+  <div class="services-freestyle-grid">
+    
+    <!-- 01 工業設計：左圖右文 / 大圖展現質感 -->
+    <article class="service-item item-medium">
+      <div class="service-image-box">
+        <img src="images/photo2-2.jpg" alt="Industrial Design & 3D Visuals" class="service-img-placeholder">
+      </div>
+      <div class="service-text-box">
+        <div class="card-head">
+          <span class="card-num">01</span>
+        </div>
+        <h3 class="card-title">工業設計與 3D 視覺渲染</h3>
+        <p class="card-desc">
+         結合實體產品工業設計、3D 高質感建模渲染與 VR 互動技術，將大膽的構想轉化為具備量產可行性與極致美感的產品。
+        </p>
+        <ul class="card-tags">
+          <li>工業設計</li>
+          <li>3D 渲染</li>
+			<li>VR 虛擬實境</li>
+          <li>CMF 材質規劃</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 02 網頁與品牌：簡約卡片型 -->
+    <article class="service-item item-medium">
+      <div class="service-image-box">
+        <img src="images/photo2-3.jpg" alt="Digital Interaction & UI/UX Systems" class="service-img-placeholder">
+      </div>
+      <div class="service-text-box">
+        <div class="card-head">
+          <span class="card-num">02</span>
+        </div>
+        <h3 class="card-title">數位體驗與 UI/UX 介面設計</h3>
+        <p class="card-desc">
+          架構思維與直覺化介面設計。我們打造響應式單頁網站、多媒體互動系統與簡潔俐落的 Flash / Web 多媒體展示。
+        </p>
+        <ul class="card-tags">
+          <li>介面設計</li>
+          <li>網頁建置</li>
+			<li>資訊架構</li>
+			<li>多媒體動態</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 03 廣告動畫與平面：橫向拼貼型 -->
+    <article class="service-item item-medium">
+      <div class="service-image-box">
+        <img src="images/photo2-4.jpg" alt="Brand Identity & Visual Systems" class="service-img-placeholder">
+      </div>
+      <div class="service-text-box">
+        <div class="card-head">
+          <span class="card-num">03</span>
+        </div>
+        <h3 class="card-title">品牌識別與視覺系統規劃</h3>
+        <p class="card-desc">
+          規劃完整且一致的企業品牌視覺系統、Logo 標誌設計與規範手冊，賦予企業大膽且專業的市場形象。
+        </p>
+        <ul class="card-tags">
+          <li>品牌策略</li>
+          <li>企業識別系統</li>
+			<li>標誌設計</li>
+          <li>視覺規範</li>
+        </ul>
+      </div>
+    </article>
+	  
+	  <!-- 04 品牌宣傳與平面出版 -->
+    <article class="service-item item-medium">
+      <div class="service-image-box">
+        <img src="images/photo2-5.jpg" alt="Marketing Communications & Print Design" class="service-img-placeholder">
+      </div>
+      <div class="service-text-box">
+        <div class="card-head">
+          <span class="card-num">04</span>
+        </div>
+        <h3 class="card-title">行銷宣傳與包裝印刷設計</h3>
+        <p class="card-desc">
+          從結構包裝設計、展覽會場視覺規劃，到精裝產品型錄、宣傳海報與 eDM 製作，確保您的品牌故事在各種介質上完美展現。
+        </p>
+        <ul class="card-tags">
+          <li>包裝設計</li>
+          <li>展覽視覺</li>
+			<li>型錄印刷</li>
+          <li>電子廣告行銷</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Company Intro 區塊：設計思維 Manifesto + 中英文 Toggle -->
+<section class="industrial-about" id="about">
+  <div class="about-inside">
+	  <div class="section-header">
+    <span class="section-num">/ 02</span>
+    <h2 class="section-title">公司簡介</h2>
+  </div>
+
+  <div class="about-container">
+    <!-- 英文版內容 -->
+    <div class="about-content">
+      <h3 class="manifesto-title">
+        從純粹造型語彙，到現代數位視覺重構。
+      </h3>
+      <div class="about-text-grid">
+        <p>
+          三角有限公司創立於 1996 年，近三十年來始終站在現代視覺美學的前端。隨著數位載體與媒體形式的演進，我們持續汲取新穎科技與當代視覺趨勢，打破傳統設計的邊界。
+        </p>
+        <p>
+          我們擁有專業齊全的設計團隊，並長期結盟專業攝影師、展覽工程團隊、翻譯顧問與高階印刷廠，為客戶提供兼具工程嚴謹度與戰略高度的全方位設計方案。
+        </p>
+      </div>
+    </div>
+
+    <!-- 數據信賴指標 (Factiva Style) -->
+    <div class="stats-row">
+      <div class="stat-item">
+        <span class="stat-num">1996</span>
+        <span class="stat-label">創立年份</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">360°</span>
+        <span class="stat-label">全方位設計範疇</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">ENDLESS</span>
+        <span class="stat-label">不斷演變的美學</span>
+      </div>
+    </div>
+  </div>
+	</div>
+</section>	
+
+<!-- Works & Products 區塊：雙層式動態展示 -->
+<section class="industrial-works-v2" id="works">
+  <div class="section-header">
+    <span class="section-num">/ 03</span>
+    <h2 class="section-title">作品與產品</h2>
+  </div>
+
+  <!-- 上部分：全作品分類 - 自動無限循環輪播列 (Infinite Marquee Slider) -->
+  <div class="marquee-section-wrapper">
+    <div class="marquee-header">
+      <span class="marquee-tag">// ALL WORKS ARCHIVE</span>
+      <span class="marquee-hint">懸停暫停滾動</span>
+    </div>
+
+    <div class="marquee-container">
+      <div class="marquee-track">
+        <!-- 輪播卡片 01 -->
+        <a href="#" class="marquee-card">
+          <img src="images/photo1-1.jpg" alt="Industrial Hardware" class="marquee-img">
+          <div class="marquee-overlay">
+            <span class="card-cat">AD DESIGN</span>
+            <h4 class="card-name">平面廣告視覺</h4>
+          </div>
+        </a>
+
+        <!-- 輪播卡片 02 -->
+        <a href="#" class="marquee-card">
+          <img src="images/photo1-4.jpg" alt="RWD Web Design" class="marquee-img">
+          <div class="marquee-overlay">
+            <span class="card-cat">WEB DEVELOPMENT</span>
+            <h4 class="card-name">響應式單頁網站</h4>
+          </div>
+        </a>
+
+        <!-- 輪播卡片 03 -->
+        <a href="#" class="marquee-card">
+          <img src="images/photo2-1.jpg" alt="Motion Graphic" class="marquee-img">
+          <div class="marquee-overlay">
+            <span class="card-cat">3D RENDERING</span>
+            <h4 class="card-name">工業渲染特寫</h4>
+          </div>
+        </a>
+
+        <!-- 輪播卡片 04 -->
+        <a href="#" class="marquee-card">
+          <img src="images/photo1-2.jpg" alt="Package Design" class="marquee-img">
+          <div class="marquee-overlay">
+            <span class="card-cat">PACKAGING DESIGN</span>
+            <h4 class="card-name">精裝產品外盒</h4>
+          </div>
+        </a>
+
+        <!-- 輪播卡片 05 -->
+        <a href="#" class="marquee-card">
+          <img src="images/photo1-3.jpg" alt="Product Styling" class="marquee-img">
+          <div class="marquee-overlay">
+            <span class="card-cat">UI/UX DESIGN</span>
+            <h4 class="card-name">軟體控制介面</h4>
+          </div>
+        </a>
+
+        <!-- 重複一組卡片以實現 CSS 無縫無限循環 (Seamless Infinite Loop) -->
+        <a href="#" class="marquee-card" aria-hidden="true">
+          <img src="images/photo1-1.jpg" alt="" class="marquee-img">
+          <div class="marquee-overlay">
+            <span class="card-cat">AD DESIGN</span>
+            <h4 class="card-name">平面廣告視覺</h4>
+          </div>
+        </a>
+        <a href="#" class="marquee-card" aria-hidden="true">
+          <img src="images/photo1-4.jpg" alt="" class="marquee-img">
+          <div class="marquee-overlay">
+            <span class="card-cat">WEB DEVELOPMENT</span>
+            <h4 class="card-name">響應式單頁網站</h4>
+          </div>
+        </a>
+        <a href="#" class="marquee-card" aria-hidden="true">
+          <img src="images/photo2-1.jpg" alt="" class="marquee-img">
+          <div class="marquee-overlay">
+            <span class="card-cat">3D RENDERING</span>
+            <h4 class="card-name">工業渲染特寫</h4>
+          </div>
+        </a>
+        <a href="#" class="marquee-card" aria-hidden="true">
+          <img src="images/photo1-2.jpg" alt="" class="marquee-img">
+          <div class="marquee-overlay">
+            <span class="card-cat">PACKAGING DESIGN</span>
+            <h4 class="card-name">精裝產品外盒</h4>
+          </div>
+        </a>
+        <a href="#" class="marquee-card" aria-hidden="true">
+          <img src="images/photo1-3.jpg" alt="" class="marquee-img">
+          <div class="marquee-overlay">
+            <span class="card-cat">UI/UX DESIGN</span>
+            <h4 class="card-name">軟體控制介面</h4>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 下部分：最新作品焦點展示器 (Featured Showcase Slider) -->
+  <div class="featured-showcase-wrapper">
+    <div class="showcase-top-bar">
+      <div class="showcase-title-group">
+        <span class="badge">FEATURED</span>
+        <h3 class="showcase-main-title">最新主力作品</h3>
+      </div>
+      <!-- 左右控制按鈕 -->
+      <div class="slider-controls">
+        <button class="slider-btn prev-btn" id="prevWorkBtn" aria-label="Previous Work">←</button>
+        <span class="slider-counter" id="workCounter">01 / 05</span>
+        <button class="slider-btn next-btn" id="nextWorkBtn" aria-label="Next Work">→</button>
+      </div>
+    </div>
+
+    <!-- 預設 5 張圖切換區 -->
+    <div class="featured-slider-container">
+      <div class="featured-slide active" data-index="1">
+        <img src="images/FEATURED-1.png" alt="Latest Work 1" class="featured-img">
+      </div>
+
+      <div class="featured-slide" data-index="2">
+        <img src="images/FEATURED-2.png" alt="Latest Work 2" class="featured-img">
+      </div>
+
+      <div class="featured-slide" data-index="3">
+        <img src="images/FEATURED-3.png" alt="Latest Work 3" class="featured-img">
+      </div>
+
+      <div class="featured-slide" data-index="4">
+        <img src="images/FEATURED-4.png" alt="Latest Work 4" class="featured-img">
+      </div>
+
+      <div class="featured-slide" data-index="5">
+        <img src="images/FEATURED-5.png" alt="Latest Work 5" class="featured-img">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer 區塊：大字號 CTA + 工業風聯絡資訊 -->
+<footer class="industrial-footer" id="contact">
+  <div class="footer-container">
+    <div class="footer-cta">
+      <span class="footer-tag">準備好開始您的新專案了嗎？</span>
+      <h2 class="footer-heading">讓我們一同打造 <br><span class="outline-text">打破常規的視覺體驗</span></h2>
+      <a href="mailto:triangle.design@gmail.com" class="footer-email-btn">triangle.design@gmail.com ↗</a>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-col">
+        <span class="col-title">TRIANGLE DESIGN CO.</span>
+		  <p>台灣 / 新竹</p>
+      </div>
+      <div class="footer-col">
+        <span class="col-title">OFFICE LINE</span>
+        <p>TEL: 03-123 4567</p>
+		  <p>FAX: 03-7654 321</p>
+		  <a href="#" target="_blank" style="font-weight: 800;">客戶專屬校稿與檔案傳輸專區</a>
+      </div>
+      <div class="footer-col">
+        <span class="col-title">SOCIAL</span>
+        <a href="#" target="_blank">Facebook</a>
+      </div>
+    </div>
+
+    <div class="footer-copyright">
+      <span>© 2026 TRIANGLE DESIGN. ALL RIGHTS RESERVED 三角有限公司.</span>
+    </div>
+  </div>
+</footer>
+	
+	<button id="backToTopBtn" class="back-to-top-btn" aria-label="Back to top">
+  ↑ TOP
+</button>
+	
+<!-- 工業精密十字準星游標 (Custom Industrial Cursor) -->
+<div class="custom-cursor" id="customCursor" aria-hidden="true">
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing">
+    <span class="cursor-label" id="cursorLabel">VIEW ↗</span>
+  </div>
+</div>	
+	
+<script src="js/main.js"></script>
+</body>
+</html>
